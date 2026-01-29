@@ -1,0 +1,52 @@
+FROM python:3.11-slim
+
+# Gunakan sumber HTTPS Debian agar stabil
+RUN echo "deb https://deb.debian.org/debian bookworm main" > /etc/apt/sources.list && \
+    echo "deb https://deb.debian.org/debian-security bookworm-security main" >> /etc/apt/sources.list
+
+# Install dependencies sistem untuk Chromium via Playwright
+RUN apt-get update && apt-get install -y \
+    curl \
+    wget \
+    gnupg \
+    libglib2.0-0 \
+    libnss3 \
+    libgconf-2-4 \
+    libfontconfig1 \
+    libxss1 \
+    libasound2 \
+    libxtst6 \
+    libxshmfence-dev \
+    libatk-bridge2.0-0 \
+    libgtk-3-0 \
+    ca-certificates \
+    fonts-liberation \
+    libappindicator3-1 \
+    libatk1.0-0 \
+    libx11-xcb1 \
+    libxcomposite1 \
+    libxdamage1 \
+    libxrandr2 \
+    libgl1 \
+    xdg-utils \
+    && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+# Upgrade pip dan alat bantu build
+RUN pip install --upgrade pip setuptools wheel
+
+# Set direktori kerja aplikasi
+WORKDIR /app
+
+# Salin dan install dependensi Python
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Gunakan hanya IPv4 dan install hanya Chromium (tidak install Firefox/WebKit/FFMPEG)
+ENV NODE_OPTIONS="--dns-result-order=ipv4first"
+RUN playwright install chromium --with-deps
+
+# Salin seluruh source code aplikasi
+COPY . .
+
+# Jalankan server FastAPI
+CMD ["uvicorn", "main2:app", "--host", "0.0.0.0", "--port", "8000"]

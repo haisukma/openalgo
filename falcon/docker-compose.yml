@@ -1,0 +1,116 @@
+version: "3.9"
+
+services:
+  app1:
+    build:
+      context: ./app1
+      dockerfile: Dockerfile
+    container_name: fastapi-app1
+    ports:
+      - "8005:8000"
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./storage:/app/storage
+      - ./shared:/app/shared
+    restart: unless-stopped
+    env_file:
+      - ./app1/.env
+    networks:
+      - appnet
+
+  app2:
+    build:
+      context: ./app2
+      dockerfile: Dockerfile
+    container_name: fastapi-app2
+    ports:
+      - "8006:8000"
+    command: uvicorn main2:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./storage:/app/storage
+      - ./shared:/app/shared
+    restart: unless-stopped
+    env_file:
+      - ./app2/.env
+    networks:
+      - appnet
+
+  tipranks:
+    build:
+      context: ./app3
+      dockerfile: Dockerfile
+    container_name: tipranks-scheduler
+    volumes:
+      - ./public:/app/public     # Mount folder public untuk hasil CSV
+    restart: unless-stopped
+    networks:
+      - appnet
+
+  app4:   # Menambahkan app4 di sini
+    build:
+      context: ./app4
+      dockerfile: Dockerfile
+    container_name: fastapi-app4
+    ports:
+      - "8007:8000"  # Menetapkan port yang berbeda agar tidak bentrok
+    command: uvicorn fastapi4:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./storage:/app/storage
+      - ./shared:/app/shared
+    restart: unless-stopped
+    networks:
+      - appnet
+  
+  app5:
+    build:
+      context: ./app5    # Ganti ini sesuai folder FastAPI screener kamu
+      dockerfile: Dockerfile
+    container_name: fastapi-app5
+    ports:
+      - "8008:8000"
+    command: uvicorn main5:app --host 0.0.0.0 --port 8000  # Pastikan file screener.py ada dan punya app
+    volumes:
+      - ./storage:/app/storage
+      - ./shared:/app/shared
+    restart: unless-stopped
+    env_file:
+      - ./app5/.env
+    networks:
+      - appnet
+  
+  app6:
+    build:
+      context: ./app6
+      dockerfile: Dockerfile
+    container_name: fastapi-app6
+    ports:
+      - "8010:8000"  # port host 8010, port container 8000
+    command: uvicorn main6:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ./storage:/app/storage
+      - ./shared:/app/shared
+    restart: unless-stopped
+    env_file:
+      - ./app6/.env
+    networks:
+      - appnet
+
+  translator:
+    image: libretranslate/libretranslate:latest
+    container_name: translator
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+    networks:
+      - appnet
+
+  redis:
+    image: redis:alpine
+    container_name: fastapi-redis
+    restart: unless-stopped
+    networks:
+      - appnet
+
+networks:
+  appnet:
+    driver: bridge

@@ -1,0 +1,97 @@
+<?php
+
+namespace App\Console\Commands;
+
+use Illuminate\Console\Command;
+use Illuminate\Support\Facades\DB;
+use App\Jobs\SyncCompanyOverviewJob;
+
+class SyncCompanyOverview extends Command
+{
+    protected $signature = 'company:overview:sync
+                            {symbols?* : Daftar simbol manual (IBM AAPL MSFT)}
+                            {--all : Ambil dari tabel md_symbols}
+                            {--type=Stock : Filter asset_type (Stock|ETF|ALL)}
+                            {--exchange= : Comma list exchange (NASDAQ,NYSE)}
+                            {--only-active : Hanya status=Active & delisting_date NULL}
+                            {--chunk=50 : Banyaknya per batch enqueue/eksekusi}
+                            {--sync : Jalankan langsung (tanpa queue worker)}
+                            {--queue=alpha : Nama antrean saat mode queue}';
+
+    protected $description = 'Sinkron Company Overview dari Alpha ke DB lokal';
+
+    public function handle(): int
+    {
+        $symbols = collect($this->argument('symbols'));
+
+        if ($this->option('all')) {
+            $q = DB::table('md_symbols')->select('symbol');
+
+            if ($this->option('only-active')) {
+                $q->where('status', 'Active')->whereNull('delisting_date');
+            }
+
+            $type = strtoupper($this->option('type') ?? 'Stock');
+            if ($type !== 'ALL') {
+                $q->where('asset_type', $type);
+            }
+
+            $ex = $this->option('exchange')
+                ? collect(explode(',', $this->option('exchange')))
+                ->map(fn($v) => trim($v))
+                ->filter()
+                ->all()
+                : [];
+
+            if (!empty($ex)) {
+                $q->whereIn('exchange', $ex);
+            }
+
+            // Tambahkan orderBy agar deterministik
+            $symbols = $q->orderBy('symbol')->pluck('symbol');
+        }
+
+        if ($symbols->isEmpty()) {
+            $this->warn('Tidak ada simbol untuk disinkron.');
+            return self::INVALID;
+        }
+
+        $chunk   = (int) $this->option('chunk');
+        $useSync = (bool) $this->option('sync');
+        $queue   = (string) $this->option('queue') ?: 'alpha';
+
+        $total   = $symbols->count();
+        $bar     = $this->output->createProgressBar($total);
+        $bar->start();
+
+        $processed = 0;
+
+        $symbols->chunk($chunk)->each(function ($batch) use ($useSync, $queue, $bar, &$processed) {
+            foreach ($batch as $sym) {
+                $job = new SyncCompanyOverviewJob(strtoupper($sym));
+
+                if ($useSync) {
+                    // Jalankan langsung tanpa worker
+                    dispatch_sync($job);
+                } else {
+                    // Enqueue ke antrean tertentu → butuh worker
+                    dispatch($job)->onQueue($queue);
+                }
+
+                $processed++;
+                $bar->advance();
+            }
+        });
+
+        $bar->finish();
+        $this->newLine();
+
+        if ($useSync) {
+            $this->info("Selesai (sync) untuk {$processed} simbol.");
+        } else {
+            $this->info("Queued {$processed} simbol ke antrean '{$queue}'.");
+        }
+
+        return self::SUCCESS;
+    }
+}

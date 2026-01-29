@@ -1,0 +1,44 @@
+.price-card {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    background: #fff;
+}
+.price {
+    font-size: 2rem;
+    font-weight: bold;
+}
+.old-price {
+    text-decoration: line-through;
+    color: #a19f9f;
+    font-size: 0.9rem;
+}
+.save-tag {
+    background: #ffeeba;
+    color: #856404;
+    font-weight: 600;
+    font-size: 0.8rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+.feature-list li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.feature-list i {
+    margin-right: 8px;
+    color: #333;
+}
+.product-list .list-group-item {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.product-list .list-group-item:hover {
+    background-color: #f1f5f9;
+    color: #3EB0AC;
+    transform: translateX(4px);
+}

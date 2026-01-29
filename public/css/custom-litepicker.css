@@ -1,0 +1,73 @@
+.litepicker .month-item-header__dropdowns {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin-bottom: 12px;
+}
+
+.litepicker .month-item-header__dropdowns select {
+  display: inline-block;
+  min-width: 130px !important;
+  height: 40px !important;
+  padding: 6px 32px 6px 14px;
+  font-size: 15px;
+  color: #3f5137;
+  background-color: #f9fafb;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23666' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  background-size: 12px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.litepicker .month-item-header__dropdowns select:hover,
+.litepicker .month-item-header__dropdowns select:focus,
+.litepicker .month-item-header__dropdowns select:focus-visible {
+  background-color: #ffffff !important;
+  color: #029688 !important;
+  border-color: #029688 !important;
+  box-shadow: 0 0 0 3px rgba(2, 150, 136, 0.25) !important;
+  outline: none !important;
+}
+
+.litepicker .month-item {
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+  padding: 20px 24px;
+  transition: all 0.3s ease-in-out;
+}
+
+.litepicker .day-item.is-start-date,
+.litepicker .day-item.is-end-date,
+.litepicker .day-item.is-in-range,
+.litepicker .day-item.is-selected {
+  background-color: #029688 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+}
+
+.litepicker .day-item:hover {
+  background-color: rgba(2, 150, 136, 0.15) !important;
+  color: #029688 !important;
+}
+
+.litepicker .day-item.is-today {
+  border: 1px solid #029688 !important;
+  color: #029688 !important;
+}
+
+.litepicker {
+  font-family: "Inter", "Segoe UI", "Helvetica Neue", sans-serif;
+  font-size: 14px;
+  color: #513737;
+}

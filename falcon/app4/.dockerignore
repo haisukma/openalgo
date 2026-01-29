@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.git
+*.idea
+*.vscode
+*.log
+*.csv
+*.cache/
+venv/
+.env
+*.ipynb
+storage/
+shared/
+txtai-stocks/

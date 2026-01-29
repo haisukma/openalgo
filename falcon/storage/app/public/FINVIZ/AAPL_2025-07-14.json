@@ -1,0 +1,712 @@
+{
+  "ticker": "AAPL",
+  "scraped_at": "2025-07-14",
+  "sentiment_summary": {
+    "polarity": 0.149,
+    "subjectivity": 0.374,
+    "sentiment": "Positive",
+    "emoji": "😊"
+  },
+  "articles": [
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "10:07AM",
+      "title": "Why Apple Fell 18.1% in the First Half of 2025(Motley Fool)",
+      "url": "/news/102779/why-apple-fell-181-in-the-first-half-of-2025"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "10:00AM",
+      "title": "Industry Leaders Gather for Thirteenth Plugfest to Advance CCC Digital Key Interoperability(Business Wire)",
+      "url": "https://finance.yahoo.com/news/industry-leaders-gather-thirteenth-plugfest-140000169.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "09:50AM",
+      "title": "Apple Faces Calls to Reboot AI Strategy With Shares Slumping(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/apple-faces-calls-reboot-ai-123108385.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "09:28AM",
+      "title": "Stock Market News for Jul 14, 2025(Zacks)",
+      "url": "/news/102791/stock-market-news-for-jul-14-2025"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "09:00AM",
+      "title": "Apple Inc. (AAPL) Is a Trending Stock: Facts to Know Before Betting on It(Zacks)",
+      "url": "/news/102734/apple-inc-aapl-is-a-trending-stock-facts-to-know-before-betting-on-it"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "08:51AM",
+      "title": "Stock Market Today: Dow Jones Futures Fall As New Trump Tariffs Arrive; Apple, Boeing Make Moves (Live Coverage)(Investor's Business Daily)",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-new-trump-tariffs-tesla-tsla?mod=IBD_FV"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "08:47AM",
+      "title": "EU Official Says to Explore Asia Pacts as US Tariffs Loom(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/eu-official-says-bloc-explore-030209566.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "08:00AM",
+      "title": "Tariff-Led Volatility Ahead for Big Tech? ETFs in Focus(Zacks)",
+      "url": "/news/102625/tariff-led-volatility-ahead-for-big-tech-etfs-in-focus"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "07:37AM",
+      "title": "Tokenized stocks are the next big fintech buzzword. Are they an innovation or a regulatory loophole?(Fortune)",
+      "url": "https://finance.yahoo.com/news/tokenized-stocks-next-big-fintech-113704694.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "06:55AM",
+      "title": "Tech, Media & Telecom Roundup: Market Talk(The Wall Street Journal)",
+      "url": "https://finance.yahoo.com/m/72a2aa81-7b6a-36b3-923f-c9a69d68602e/tech%2C-media-%26-telecom.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "06:40AM",
+      "title": "Meta Offers $200M to Poach Apple AI Exec(GuruFocus.com)",
+      "url": "https://finance.yahoo.com/news/meta-offers-200m-poach-apple-104055787.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "06:30AM",
+      "title": "Trumps Tariffs Push Economies to Broaden Trade Ties(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/eu-extend-suspension-countermeasures-allow-131138688.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "05:35AM",
+      "title": "Stocks to Watch Monday: Fastenal, Amazon, Warner Bros., MicroStrategy(The Wall Street Journal)",
+      "url": "https://finance.yahoo.com/m/29afe5c2-67fb-3cbf-bcf0-e015dec2bb19/stocks-to-watch-monday%3A.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Today",
+      "time": "03:06AM",
+      "title": "Billionaire Warren Buffett Owns 5 Premier Artificial Intelligence (AI) Stocks -- but There's a Catch(Motley Fool)",
+      "url": "/news/102274/billionaire-warren-buffett-owns-5-premier-artificial-intelligence-ai-stocks-but-theres-a-catch"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-13-25",
+      "time": "09:36PM",
+      "title": "Foxconn reportedly begins iPhone 17 component imports from China as India and US watch Apple's global moves closely(DigiTimes)",
+      "url": "https://www.digitimes.com/news/a20250714VL201/foxconn-apple-iphone-manufacturing-india-usa.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-13-25",
+      "time": "06:36PM",
+      "title": "India roundup: Apple taps Indian COO amid supply chain relocation(DigiTimes)",
+      "url": "https://www.digitimes.com/news/a20250711VL200/apple-design-automotive-supply-chain-ems.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-13-25",
+      "time": "03:32PM",
+      "title": "'Superman' soars to a $122 million opening weekend in a big win for DC Studios(MarketWatch)",
+      "url": "https://www.marketwatch.com/story/superman-soars-to-a-122-million-opening-weekend-in-a-big-win-for-dc-studios-c5fd4d35?mod=mw_FV"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-13-25",
+      "time": "05:30AM",
+      "title": "Why You Shouldnt Buy an iPhone Right Now(The Wall Street Journal)",
+      "url": "https://finance.yahoo.com/m/2f736844-9710-3a22-9102-4082c2af27de/why-you-shouldn%E2%80%99t-buy-an.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-13-25",
+      "time": "04:35AM",
+      "title": "Will a Leadership Change Be Enough to Turn Apple Around?(Motley Fool)",
+      "url": "/news/102176/will-a-leadership-change-be-enough-to-turn-apple-around"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-13-25",
+      "time": "12:27AM",
+      "title": "Goldman Sachs Reiterates Its Buy Rating on Apple Stock, Keeps PT at $253(Insider Monkey)",
+      "url": "/news/102109/goldman-sachs-reiterates-its-buy-rating-on-apple-stock-keeps-pt-at-253"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "09:10PM",
+      "title": "These 5 Technology Stocks Are Money-Printing Machines(Motley Fool)",
+      "url": "/news/102096/these-5-technology-stocks-are-money-printing-machines"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "03:00PM",
+      "title": "'Magnificent 7' check-in: Why these 3 names might not 'belong'(Yahoo Finance Video)",
+      "url": "https://finance.yahoo.com/video/magnificent-7-check-why-3-190011102.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "02:41PM",
+      "title": "Apple Inc. (AAPL): I Don't Want To See Anymore People Leaving, Says Jim Cramer(Insider Monkey)",
+      "url": "/news/102081/apple-inc-aapl-i-dont-want-to-see-anymore-people-leaving-says-jim-cramer"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "02:03PM",
+      "title": "Week in Review: X CEO Linda Yaccarino steps down(TechCrunch)",
+      "url": "https://finance.yahoo.com/news/week-review-x-ceo-linda-180352847.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "09:00AM",
+      "title": "Five Themes for Investors to Watch as Earnings Season Kicks Off(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/five-themes-investors-watch-earnings-130000132.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "08:00AM",
+      "title": "Apples China Risks Are Real, But the Market Is Missing the Bigger Picture(Barchart)",
+      "url": "https://finance.yahoo.com/m/10ebf7f4-8965-3084-8891-662f05e5be85/apple%E2%80%99s-china-risks-are-real%2C.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "07:02AM",
+      "title": "Wall Street hits record highs as Nvidia tops $4T and Trump ramps up trade tensions(Detroit Free Press)",
+      "url": "https://finance.yahoo.com/m/824708de-1540-34d0-9f55-409bed58eecd/wall-street-hits-record-highs.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "07:00AM",
+      "title": "MarketBeat Week in Review - 07/07 - 07/11(MarketBeat)",
+      "url": "/news/101991/marketbeat-week-in-review-0707-0711"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "05:49AM",
+      "title": "5 No-Brainer Artificial Intelligence (AI) Stocks to Buy on the Dip(Motley Fool)",
+      "url": "/news/101973/5-no-brainer-artificial-intelligence-ai-stocks-to-buy-on-the-dip"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "05:30AM",
+      "title": "Prediction: 2 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Apple by 2030(Motley Fool)",
+      "url": "/news/101971/prediction-2-artificial-intelligence-ai-stocks-that-could-be-worth-more-than-apple-by-2030"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "05:00AM",
+      "title": "Apple CEO Tim Cook has created more shareholder value than Steve Jobs. But suddenly his weaknesses are on display in the AI era(Fortune)",
+      "url": "https://finance.yahoo.com/news/apple-ceo-tim-cook-created-090000218.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "04:07AM",
+      "title": "Where Will Apple Stock Be in 5 Years?(Motley Fool)",
+      "url": "/news/101943/where-will-apple-stock-be-in-5-years"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "03:06AM",
+      "title": "Forget About Inflation! This Is a Much Bigger Threat to Wall Street.(Motley Fool)",
+      "url": "/news/101937/forget-about-inflation-this-is-a-much-bigger-threat-to-wall-street"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "12:38AM",
+      "title": "Jim Cramer shares Costco, McDonald's, Home Depot, Starbucks news(TheStreet)",
+      "url": "https://finance.yahoo.com/m/29fe61f1-0142-3079-b959-177278f528d6/jim-cramer-shares-costco%2C.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "12:38AM",
+      "title": "Jim Cramer offers up four key stocks you need to buy(TheStreet)",
+      "url": "https://finance.yahoo.com/m/29fe61f1-0142-3079-b959-177278f528d6/jim-cramer-offers-up-four-key.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-12-25",
+      "time": "12:32AM",
+      "title": "Wall Street giant shares bold message on S&P 500's Magnificent 7(TheStreet)",
+      "url": "https://finance.yahoo.com/m/a7601685-8933-3896-81d5-06991750f408/wall-street-giant-shares-bold.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "09:57PM",
+      "title": "Google is said to pay $2.4 billion for Windsurf assets, talent(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/google-said-pay-2-4-015743216.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "07:05PM",
+      "title": "Big Tech will survive Trump tariffs, CEO of $4 trillion NVIDIA says(USA TODAY)",
+      "url": "https://finance.yahoo.com/m/d8d5d94a-43f3-343c-bc7c-55d9a75a6bc3/big-tech-will-survive-trump.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "06:06PM",
+      "title": "Apple Offers as Much as $150 Million for Formula One U.S. Rights(The Wall Street Journal)",
+      "url": "https://www.wsj.com/business/media/apple-offers-as-much-as-150-million-for-formula-one-u-s-rights-57d34655?mod=wsj_FV"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "05:46PM",
+      "title": "Rate cut expectations and strong earnings support the rally in Big Tech, says Plexo's Lo Toney(CNBC TV)",
+      "url": "https://www.youtube.com/watch?v=Njn_lgKVz2w"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "05:38PM",
+      "title": "Why Apple shouldn't replace Tim Cook yet(Yahoo Finance Video)",
+      "url": "https://finance.yahoo.com/video/why-apple-shouldnt-replace-tim-213842952.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "04:41PM",
+      "title": "Why This Public-Private Tech Darling Is Currently Among The Best Names To Watch(Investor's Business Daily)",
+      "url": "https://finance.yahoo.com/m/56a87381-986e-3b37-88c6-3b9b8d3eb15d/why-this-public-private-tech.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "04:38PM",
+      "title": "EU plans new tax on big corporates to boost budget -FT(Reuters)",
+      "url": "https://finance.yahoo.com/news/eu-plans-tax-big-corporates-203802403.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "04:27PM",
+      "title": "Stock Market Today: Stocks Finish In The Red; Dow Jones Index Bears The Brunt Of Selling(Investor's Business Daily)",
+      "url": "https://finance.yahoo.com/m/8a85a4ce-b0ce-3ce4-b28a-12935f5f15c5/stock-market-today%3A-stocks.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "04:23PM",
+      "title": "Apple bids for Formula 1 US streaming rights, Business Insider reports(Reuters)",
+      "url": "https://finance.yahoo.com/news/apple-bids-least-150-million-202332566.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "03:39PM",
+      "title": "Stock Market Today: Dow Jones Is A Big Loser, Nasdaq Weakens; Circle Internet Makes This Bold Move (Live Coverage)(Investor's Business Daily)",
+      "url": "https://finance.yahoo.com/m/8a85a4ce-b0ce-3ce4-b28a-12935f5f15c5/stock-market-today%3A-dow-jones.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "03:37PM",
+      "title": "How Apple's 'consumer-first' approach plays into the AI race(Yahoo Finance Video)",
+      "url": "https://finance.yahoo.com/video/apples-consumer-first-approach-plays-100019156.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "03:13PM",
+      "title": "Apple's 2026 Product Pipeline(Bloomberg)",
+      "url": "https://finance.yahoo.com/video/apples-2026-product-pipeline-191358969.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "02:14PM",
+      "title": "CapitalMath: Guiding the Future of Traditional Finance(NewMediaWire)",
+      "url": "https://finance.yahoo.com/news/capitalmath-guiding-future-traditional-finance-181444804.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "02:03PM",
+      "title": "Wall Street giant issues stark message on S&P 500(TheStreet)",
+      "url": "https://finance.yahoo.com/m/a7601685-8933-3896-81d5-06991750f408/wall-street-giant-issues.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "01:53PM",
+      "title": "India's $30 Trillion Dream Could Reshape Global Banking--Here's What's Coming(GuruFocus.com)",
+      "url": "https://finance.yahoo.com/news/indias-30-trillion-dream-could-175306633.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "12:26PM",
+      "title": "Stock Market Today: Dow Falls 300 Points On Trump Tariff News; Drone Makers Are Surging, Here's Why (Live Coverage)(Investor's Business Daily)",
+      "url": "https://finance.yahoo.com/m/8a85a4ce-b0ce-3ce4-b28a-12935f5f15c5/stock-market-today%3A-dow-falls.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "12:01PM",
+      "title": "Yale's Jeffrey Sonnenfeld: Tim Cook's leadership still warranted at Apple(CNBC TV)",
+      "url": "https://www.youtube.com/watch?v=rORIy4ZdYsY"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "11:57AM",
+      "title": "2 Stocks to Watch From the Prospering Computer Industry(Zacks)",
+      "url": "/news/101711/2-stocks-to-watch-from-the-prospering-computer-industry"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "11:40AM",
+      "title": "Roblox stock may rally further as Citi sees more runway growth(Investing.com)",
+      "url": "https://finance.yahoo.com/news/roblox-stock-may-rally-further-154056616.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "11:00AM",
+      "title": "K1x Named to Selling Powers 2025 List of 60 Best Companies to Sell For Alongside Apple, Microsoft and Salesforce(Business Wire)",
+      "url": "https://finance.yahoo.com/news/k1x-named-selling-power-2025-150000182.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "10:41AM",
+      "title": "Apple Should Consider Replacing CEO Cook, Says Piecyk(Bloomberg)",
+      "url": "https://finance.yahoo.com/video/apple-consider-replacing-ceo-cook-144159689.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "10:39AM",
+      "title": "What Does Q2 Reveal About the Direction of the Global PC Market?(Zacks)",
+      "url": "/news/101592/what-does-q2-reveal-about-the-direction-of-the-global-pc-market"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "10:08AM",
+      "title": "Alibaba Risks Deepening $100 Billion Rout as Turf War Heats Up(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/alibaba-risks-deepening-100-billion-025320945.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "09:46AM",
+      "title": "US Judge drops anti-competitive lawsuit against Apple, Visa, Mastercard(Electronic Payments)",
+      "url": "https://finance.yahoo.com/m/192f8741-b147-3085-aba9-443dd4c44bd4/us-judge-drops.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "09:45AM",
+      "title": "Tucker Carlson Asks Dave Ramsey Why Credit Cards Are a Problem If You Pay Them Off  Ramsey Says, 'That's the Great Lie... Most People Don't'(Benzinga)",
+      "url": "https://finance.yahoo.com/news/tucker-carlson-asks-dave-ramsey-134517031.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "09:45AM",
+      "title": "Apple's answer is not to get a new CEO, says Craig Moffett(CNBC TV)",
+      "url": "https://www.youtube.com/watch?v=GbRquLxUy3Q"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "09:11AM",
+      "title": "Apple: Citi says June demand pull-in leads to more uncertainties in H2(Investing.com)",
+      "url": "https://finance.yahoo.com/news/apple-citi-says-june-demand-131127299.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "08:00AM",
+      "title": "Nvidia Shows Why It Is Still A Magnificent Seven Name(Investor's Business Daily)",
+      "url": "https://finance.yahoo.com/m/d9dab9ce-0ef7-3887-b18c-0ea77cd48fdf/nvidia-shows-why-it-is-still.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "07:50AM",
+      "title": "What Makes Apple (AAPL) a Competitively Advantageous Business?(Insider Monkey)",
+      "url": "/news/101112/what-makes-apple-aapl-a-competitively-advantageous-business"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "07:30AM",
+      "title": "Is This Magnificent 7 Stock Still Worth the Hype in 2025?(Barchart)",
+      "url": "https://finance.yahoo.com/m/0431865c-a902-3a1c-b12a-c3e6486a8829/is-this-magnificent-7-stock.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "06:28AM",
+      "title": "Dan Ives Says Apple (AAPL) Must Acquire Perplexity-Here's Why It's a 'No-Brainer'(Insider Monkey)",
+      "url": "/news/101040/dan-ives-says-apple-aapl-must-acquire-perplexity-heres-why-its-a-no-brainer"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "06:20AM",
+      "title": "Should SPDR S&P 500 ETF (SPY) Be on Your Investing Radar?(Zacks)",
+      "url": "/news/101081/should-spdr-sp-500-etf-spy-be-on-your-investing-radar"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "05:29AM",
+      "title": "Nvidia hits historic $4 trillion market cap(Just Auto)",
+      "url": "https://finance.yahoo.com/m/4bd0eb94-1b8f-3855-a014-b0760cf74398/nvidia-hits-historic-%244.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "05:15AM",
+      "title": "Prediction: These 3 Stocks Will Be Worth More Than Apple by 2030(Motley Fool)",
+      "url": "/news/101009/prediction-these-3-stocks-will-be-worth-more-than-apple-by-2030"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "05:05AM",
+      "title": "The Zacks Analyst Blog Highlights NVIDIA, SoundHound, Microsoft, Apple, Intel and Advanced Micro Devices(Zacks)",
+      "url": "/news/101029/the-zacks-analyst-blog-highlights-nvidia-soundhound-microsoft-apple-intel-and-advanced-micro-devices"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "04:04AM",
+      "title": "Trump Seeks Deal With West African Leaders on Deportations(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/trump-seeks-deal-west-african-080407193.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "03:43AM",
+      "title": "Apple Inc. (AAPL): Jim Cramer Peppers Trump Rep Peter Navarro With Hard Hitting Questions!(Insider Monkey)",
+      "url": "/news/100974/apple-inc-aapl-jim-cramer-peppers-trump-rep-peter-navarro-with-hard-hitting-questions"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-11-25",
+      "time": "03:05AM",
+      "title": "1 Warren Buffett Stock That Could Go Parabolic in 2025 and Beyond(Motley Fool)",
+      "url": "/news/100959/1-warren-buffett-stock-that-could-go-parabolic-in-2025-and-beyond"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "09:03PM",
+      "title": "Cathie Wood drops bold message on Apple, Tesla stock(TheStreet)",
+      "url": "https://finance.yahoo.com/m/2f9e37bc-dc87-39dd-8f8b-46f695b8c86f/cathie-wood-drops-bold.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "06:56PM",
+      "title": "Samsung capitalizes on Apple's product gap with new foldable phone pre-orders(DigiTimes)",
+      "url": "https://www.digitimes.com/news/a20250710PD235/samsung-foldable-galaxy-apple-sales.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "06:55PM",
+      "title": "Apple loses key AI talent in Meta's multi-million dollar raid(DigiTimes)",
+      "url": "https://www.digitimes.com/news/a20250709PD204/apple-meta-talent-development-alphabet.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "06:52PM",
+      "title": "Apple bleeds AI talent as tech giants wage salary war(DigiTimes)",
+      "url": "https://www.digitimes.com/news/a20250709PD205/apple-talent-competition-launch-openai.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "06:34PM",
+      "title": "These 3 Companies Generate Big Cash(Zacks)",
+      "url": "/news/100918/these-3-companies-generate-big-cash"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "05:04PM",
+      "title": "Veteran trader and analysts turn heads with new Nvidia stock price targets(TheStreet)",
+      "url": "https://finance.yahoo.com/m/79ad5ccb-9aee-321a-b3b8-5c22a6eb0cde/veteran-trader-and-analysts.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "04:58PM",
+      "title": "Replacing CEO Tim Cook would be reason to sell Apple stock, says shareholder Malcolm Ethridge(CNBC TV)",
+      "url": "https://www.youtube.com/watch?v=YbE7h7ZfQXI"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "04:58PM",
+      "title": "Apple CEO Tim Cook's legacy will be tainted if he misses AI window, says Wedbush's Dan Ives(CNBC TV)",
+      "url": "https://www.youtube.com/watch?v=GtDYyJDzW7U"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "04:53PM",
+      "title": "These Stocks Moved the Most Today: Nvidia, Delta, WK Kellogg, MP Materials, Vertiv, Helen of Troy, and More(Barrons.com)",
+      "url": "https://finance.yahoo.com/m/64e7c5d0-b402-33e1-b8c3-fca432af9109/these-stocks-moved-the-most.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "04:47PM",
+      "title": "Nvidia Hits Milestone, Helps Lift S&P, Nasdaq to All-Time Highs(The Wall Street Journal)",
+      "url": "https://finance.yahoo.com/m/0617c875-a569-3a00-8b8c-3e6cb231d911/nvidia-hits-milestone%2C-helps.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "04:31PM",
+      "title": "Apple Needs 'Product-Focused CEO,' Say Analysts As Tim Cook Faces Heat Over AI Failures And Innovation Slump(Benzinga)",
+      "url": "https://finance.yahoo.com/news/apple-needs-product-focused-ceo-203103999.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "04:10PM",
+      "title": "Nvidia's market value tops $4 trillion(Reuters)",
+      "url": "https://finance.yahoo.com/news/nvidia-notches-4-trillion-record-201014088.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "04:10PM",
+      "title": "Nvidia Stock Closes Above $4 Trillion Milestone for First Time(Barrons.com)",
+      "url": "https://finance.yahoo.com/m/0aee95bd-46c5-3ef1-b325-fae9b51e373d/nvidia-stock-closes-above-%244.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "03:58PM",
+      "title": "Here's who could replace Tim Cook as Apple's CEO(CNBC TV)",
+      "url": "https://www.youtube.com/watch?v=0vv--xG3oxg"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "03:39PM",
+      "title": "Big Tech ETF rises as Tesla sees large jump(MarketWatch)",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-set-to-slip-after-s-p-500-finished-at-second-highest-level-nvidia-in-focus/card/big-tech-etf-rises-as-tesla-sees-large-jump-ceu9tI2RdYnoDp3VVnZn?mod=mw_FV"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "03:24PM",
+      "title": "How to play Apple shares and big bank earnings as the stock market hits another record(MarketWatch)",
+      "url": "https://www.marketwatch.com/story/how-to-play-apple-shares-and-big-bank-earnings-as-the-stock-market-hits-another-record-0783e99f?mod=mw_FV"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "03:20PM",
+      "title": "AI device startup that sued OpenAI and Jony Ive is now suing its own ex-employee over trade secrets(Associated Press Finance)",
+      "url": "https://finance.yahoo.com/news/ai-device-startup-sued-openai-192012041.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "03:05PM",
+      "title": "Apple plans new MacBook Pro, iPhone 17e and iPads by early 2026(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/apple-plans-macbook-pro-iphone-190509094.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "03:00PM",
+      "title": "Can SoundHound AI Stock Be the Next NVIDIA, and Is It a Buy?(Zacks)",
+      "url": "/news/100713/can-soundhound-ai-stock-be-the-next-nvidia-and-is-it-a-buy"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "02:58PM",
+      "title": "Patrick McGee: Tim Cook was never a product visionary and it didn't matter before, now it does(CNBC TV)",
+      "url": "https://www.youtube.com/watch?v=W1PR1LjCARw"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "02:31PM",
+      "title": "Nvidia Stock Edges Up After $4 Trillion Milestone(Barrons.com)",
+      "url": "https://finance.yahoo.com/m/0aee95bd-46c5-3ef1-b325-fae9b51e373d/nvidia-stock-edges-up-after.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "02:26PM",
+      "title": "These Stocks Are Moving the Most Today: Nvidia, Delta, WK Kellogg, MP Materials, Vertiv, Helen of Troy, and More(Barrons.com)",
+      "url": "https://finance.yahoo.com/m/64e7c5d0-b402-33e1-b8c3-fca432af9109/these-stocks-are-moving-the.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "12:16PM",
+      "title": "As X loses its CEO, daily usage is down and competition is growing(TechCrunch)",
+      "url": "https://finance.yahoo.com/news/x-loses-ceo-daily-usage-161654156.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "12:16PM",
+      "title": "Samsung Plans to Unveil Its First Trifold Smartphone in 2025(Bloomberg)",
+      "url": "https://finance.yahoo.com/news/samsung-plans-unveil-first-trifold-161612317.html"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "12:00PM",
+      "title": "Disney Gains 9.3% YTD: 3 Key Reasons to Buy the Stock in 2H25(Zacks)",
+      "url": "/news/100593/disney-gains-93-ytd-3-key-reasons-to-buy-the-stock-in-2h25"
+    },
+    {
+      "ticker": "AAPL",
+      "date": "Jul-10-25",
+      "time": "11:20AM",
+      "title": "Nvidia Stock Slips After $4 Trillion Milestone. CEO Huang to Meet With China: Report.(Barrons.com)",
+      "url": "https://www.barrons.com/articles/nvidia-stock-price-today-huang-china-cdbd9311?mod=bar_FV"
+    }
+  ]
+}
